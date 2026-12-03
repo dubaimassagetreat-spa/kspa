@@ -152,7 +152,7 @@ function videos(root) {
 function sliders(root) {
   const els = [...root.querySelectorAll('.guten-client-logo .swiper-container, .guten-testimonials .swiper-container')]
   if (!els.length) return
-  Promise.all([import('swiper'), import('swiper/modules'), import('swiper/css'), import('swiper/css/pagination')]).then(([{ default: Swiper }, { Autoplay, Pagination, Navigation }]) => {
+  Promise.all([import('swiper'), import('swiper/modules'), import('swiper/css')]).then(([{ default: Swiper }, { Autoplay, Pagination, Navigation }]) => {
     els.forEach((el) => {
       const bp = JSON.parse(el.getAttribute('data-breakpoints') || '{}')
       // Gutenverse moves the 768/1024 breakpoints to mobile+1 / tablet+1
