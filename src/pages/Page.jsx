@@ -14,7 +14,11 @@ function Services({ current }) {
         <Link key={s.slug} to={s.path} className="service">
           <img src={`/img/${s.image}-700.webp`} alt={s.name} width="700" height="467" loading="lazy" decoding="async" />
           <span className="service-name">{s.name}</span>
-          {s.from && <span className="service-from">from {s.from}</span>}
+          {s.from && (
+            <span className="service-from">
+              from <span className="price-val">{s.from.replace(/\s*AED$/, '')}<span className="price-cur"> AED</span></span>
+            </span>
+          )}
         </Link>
       ))}
     </div>

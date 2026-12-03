@@ -197,7 +197,16 @@
   "description": "Enjoy a massage and Moroccan bath in Dubai with deep cleansing, exfoliation, and relaxing massage, luxury Moroccan bath and massage near you.",
   "h1": "Massage and Moroccan Bath in Dubai, Deep Cleansing & Total Relaxation",
   "image": "massage-dubai-moroccan-bath-1-1",
-  "prices": []
+  "prices": [
+   {
+    "d": "1h 45 min",
+    "p": "850 AED"
+   },
+   {
+    "d": "2h 30 min",
+    "p": "1,100 AED"
+   }
+  ]
  },
  "swedish-massage-dubai": {
   "title": "Swedish Massage Dubai | Tension Relaxation Treatment | KSPA",

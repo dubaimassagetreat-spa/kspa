@@ -109,7 +109,8 @@ h1, h2, h3, h4, h5 { color: var(--white); line-height: 1.2; margin: 0 0 0.6em; f
 .service:hover { transform: translateY(-3px); border-color: var(--pink-2); color: var(--white); }
 .service img { width: 100%; aspect-ratio: 3 / 2; object-fit: cover; }
 .service-name { padding: 16px 18px 4px; font-weight: 600; line-height: 1.35; }
-.service-from { padding: 0 18px 16px; font-size: 14px; color: var(--pink); }
+.service-from { margin-top: auto; display: flex; align-items: baseline; gap: 8px; padding: 0 18px 16px; font-size: 15px; color: rgba(255, 255, 255, 0.6); }
+.service-from .price-val { font-size: 22px; }
 .service-name:last-child { padding-bottom: 16px; }
 
 /* Reviews */
