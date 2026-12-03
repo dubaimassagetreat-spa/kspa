@@ -1,0 +1,34 @@
+name: fetch-assets
+# Temporary: pulls pages and images of the old WordPress site into raw/ for the migration.
+on:
+  push:
+    branches: [main]
+    paths: ['fetch/list.txt']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download
+        run: |
+          : > fetch/report.txt
+          while read -r url dest; do
+            [ -z "$url" ] && continue
+            mkdir -p "$(dirname "$dest")"
+            code=$(curl -sS -L -m 120 --retry 2 \
+              -A "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36" \
+              -o "$dest" -w '%{http_code} %{content_type} %{size_download}' "$url" || echo "ERR")
+            echo "$code $url" >> fetch/report.txt
+            case "$code" in 200*) ;; *) rm -f "$dest";; esac
+          done < fetch/list.txt
+          cut -c1-3 fetch/report.txt | sort | uniq -c
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git diff --cached --quiet || git commit -m "Fetch pages and images from the old site"
+          git push
