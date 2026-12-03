@@ -148,6 +148,31 @@ function videos(root) {
   })
 }
 
+// Gutenverse sliders (client logos, testimonials): same settings as the old site.
+function sliders(root) {
+  const els = [...root.querySelectorAll('.guten-client-logo .swiper-container, .guten-testimonials .swiper-container')]
+  if (!els.length) return
+  Promise.all([import('swiper'), import('swiper/modules'), import('swiper/css'), import('swiper/css/pagination')]).then(([{ default: Swiper }, { Autoplay, Pagination, Navigation }]) => {
+    els.forEach((el) => {
+      const bp = JSON.parse(el.getAttribute('data-breakpoints') || '{}')
+      // Gutenverse moves the 768/1024 breakpoints to mobile+1 / tablet+1
+      const breakpoints = { ...bp }
+      if (bp[768]) { delete breakpoints[768]; breakpoints[MOBILE + 1] = bp[768] }
+      if (bp[1024]) { delete breakpoints[1024]; breakpoints[TABLET + 1] = bp[1024] }
+      el.classList.add('swiper')
+      const parent = el.parentElement
+      new Swiper(el, {
+        modules: [Autoplay, Pagination, Navigation],
+        loop: el.getAttribute('data-loop') === 'true',
+        autoplay: el.getAttribute('data-autoplay') === 'true' ? { delay: parseInt(el.getAttribute('data-timeout') || '3000', 10) } : false,
+        pagination: el.getAttribute('data-nav') === 'true' ? { el: el.querySelector('.swiper-pagination'), clickable: true } : false,
+        navigation: el.getAttribute('data-arrow') === 'true' ? { nextEl: parent.querySelector('.swiper-button-next'), prevEl: parent.querySelector('.swiper-button-prev') } : false,
+        breakpoints,
+      })
+    })
+  })
+}
+
 // Contact form: no WordPress backend any more, so the message opens in WhatsApp.
 function forms(root) {
   root.querySelectorAll('form[data-whatsapp]').forEach((form) => {
@@ -172,4 +197,5 @@ export function enhance(root) {
   run(reviews)
   run(videos)
   run(forms)
+  run(sliders)
 }
