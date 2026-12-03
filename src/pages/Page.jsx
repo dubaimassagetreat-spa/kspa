@@ -3,6 +3,7 @@ import { Link, useNavigate } from 'react-router-dom'
 import { getPage, loadPage } from '../content.js'
 import { SITE, SERVICES, routes } from '../site.js'
 import reviews from '../reviews.json'
+import meta from '../meta.json'
 
 const POLICY = ['privacy-policy', 'terms-of-use', 'cookie-policy']
 
@@ -11,15 +12,27 @@ function Services({ current }) {
   return (
     <div className="services">
       {list.map((s) => (
-        <Link key={s.slug} to={s.path} className="service">
-          <img src={`/img/${s.image}-700.webp`} alt={s.name} width="700" height="467" loading="lazy" decoding="async" />
-          <span className="service-name">{s.name}</span>
-          {s.from && (
-            <span className="service-from">
-              from <span className="price-val">{s.from.replace(/\s*AED$/, '')}<span className="price-cur"> AED</span></span>
-            </span>
-          )}
-        </Link>
+        <div key={s.slug} className="svc">
+          <Link to={s.path} className="svc-thumb" tabIndex={-1} aria-hidden="true">
+            <img src={`/img/${s.image}-700.webp`} alt="" width="700" height="467" loading="lazy" decoding="async" />
+            <span className="svc-overlay" />
+          </Link>
+          <div className="svc-price">
+            <div className="svc-table">
+              {(meta[s.slug]?.prices || []).map((p) => (
+                <div key={p.d} className="svc-col">
+                  <div className="svc-time">{p.d}</div>
+                  <div className="svc-amount">{p.p.replace(/,/g, '')}</div>
+                </div>
+              ))}
+            </div>
+            <div className="svc-buttons">
+              <a className="svc-btn svc-call" href={`tel:${SITE.phone}`}>Book Now</a>
+              <a className="svc-btn svc-wa" href={SITE.whatsapp} target="_blank" rel="noopener">Whats App</a>
+            </div>
+          </div>
+          <h3 className="svc-title"><Link to={s.path}>{s.name}</Link></h3>
+        </div>
       ))}
     </div>
   )
