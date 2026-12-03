@@ -90,7 +90,7 @@ function reviews(root) {
     let index = 0
     const layout = () => {
       const width = container.getBoundingClientRect().width || window.innerWidth
-      cols = Math.max(1, Math.min(items.length, Math.floor(width / target)))
+      cols = Math.max(1, Math.min(items.length, Math.floor(width / (target + 16))))
       container.className = container.className.replace(/\bti-col-\d+\b/, '') + ' ti-col-' + cols
       index = Math.min(index, items.length - cols)
       move()
@@ -148,6 +148,22 @@ function videos(root) {
   })
 }
 
+// Contact form: no WordPress backend any more, so the message opens in WhatsApp.
+function forms(root) {
+  root.querySelectorAll('form[data-whatsapp]').forEach((form) => {
+    form.addEventListener('submit', (e) => {
+      e.preventDefault()
+      const name = form.querySelector('[name="input-text-name"]')
+      if (name && !name.value.trim()) { name.focus(); name.reportValidity?.(); return }
+      const lines = [...form.querySelectorAll('input:not([type=hidden]), textarea')]
+        .filter((i) => i.value.trim())
+        .map((i) => `${i.placeholder || i.name}: ${i.value.trim()}`)
+      const text = 'Message from kspa.ae\n' + lines.join('\n')
+      window.open(`https://api.whatsapp.com/send?phone=${form.getAttribute('data-whatsapp')}&text=${encodeURIComponent(text)}`, '_blank', 'noopener')
+    })
+  })
+}
+
 export function enhance(root) {
   if (!root) return
   const run = (f) => { try { f(root) } catch (e) { console.error(e) } }
@@ -155,4 +171,5 @@ export function enhance(root) {
   run(menus)
   run(reviews)
   run(videos)
+  run(forms)
 }
