@@ -1,0 +1,16 @@
+# Old WordPress addresses -> current pages
+/aromatherapy-massage/                  /aromatherapy-massage-dubai/   301
+/bamboo-massage/                        /bamboo-massage-dubai/         301
+/couples-massage/                       /couples-massage-dubai/        301
+/deep-tissue-massage/                   /deep-tissue-massage-dubai/    301
+/four-hands-massage/                    /four-hands-massage-dubai/     301
+/hot-stone-massage/                     /hot-stone-massage-dubai/      301
+/six-hands-massage/                     /six-hands-massage-dubai/      301
+/stretching-massage/                    /thai-massage-dubai/           301
+/moroccan-bath-swedish-massage/         /moroccan-bath-dubai/          301
+/special-combo-massage-moroccan-bath/   /special-combo-massage/        301
+/facial-massage/                        /services/                     301
+/facial-massage-dubai/                  /services/                     301
+/full-body-massage-dubai/               /services/                     301
+/wp-admin/*                             /                              302
+/wp-login.php                           /                              302

@@ -1,0 +1,241 @@
+{
+ "about-us": {
+  "title": "Trusted Spa & Massage Wellness Experts | About KSPA Dubai",
+  "description": "Learn about KSPA Dubai, a trusted spa offering professional massage and wellness services with expert therapists, clean spaces, and a relaxing experience.",
+  "h1": "About Us",
+  "image": "kspa-dubai-about-new",
+  "prices": []
+ },
+ "aromatherapy-massage-dubai": {
+  "title": "Aromatherapy Massage in Dubai | Essential Oil Treatment | KSPA",
+  "description": "Aromatherapy massage in Dubai at KSPA. Lavender, eucalyptus, or citrus oil chosen at consultation. 60 min 450 AED, 90 min 650 AED. Mövenpick, Oud Metha.",
+  "h1": "Aromatherapy Massage Dubai with Your Choice of Essential Oils",
+  "image": "aromatherapy-massage-kspa-dubai-1",
+  "prices": [
+   {
+    "d": "60 min",
+    "p": "450 AED"
+   },
+   {
+    "d": "90 min",
+    "p": "650 AED"
+   }
+  ]
+ },
+ "bamboo-massage-dubai": {
+  "title": "Bamboo Massage Dubai | Certified Therapists at KSPA",
+  "description": "Book a bamboo massage in Dubai at KSPA, Mövenpick Hotel, Oud Metha. Certified therapists, private rooms, adjustable pressure. From AED 550.",
+  "h1": "Bamboo Massage Dubai with Certified Therapists",
+  "image": "bamboo-massage-dubai-kspa-new",
+  "prices": [
+   {
+    "d": "60 min",
+    "p": "550 AED"
+   },
+   {
+    "d": "90 min",
+    "p": "850 AED"
+   }
+  ]
+ },
+ "contact-us": {
+  "title": "Book Your Massage & Spa Session | Contact KSPA Dubai",
+  "description": "Get in touch with KSPA Dubai to book your massage or spa session. Call, WhatsApp, or visit us for quick support and easy appointment scheduling.",
+  "h1": "Contact Us",
+  "image": "spa-in-dubai-kspa",
+  "prices": []
+ },
+ "cookie-policy": {
+  "title": "Cookie Policy | KSPA",
+  "description": "Learn how KSPA uses cookies and similar technologies to improve your browsing experience, analyse website traffic, and support our marketing activities.",
+  "h1": "Cookie Policy",
+  "image": null,
+  "prices": []
+ },
+ "couples-massage-dubai": {
+  "title": "Couples Massage in Dubai | Relax & Reconnect Together | KSPA",
+  "description": "Enjoy a relaxing couples massage in Dubai with full privacy, expert therapists, soothing massage oil for couples, and a calm spa setting to reconnect together.",
+  "h1": "Couples Massage Dubai with Your Own Choice of Treatment",
+  "image": "couples-massage-dubai",
+  "prices": [
+   {
+    "d": "60 min",
+    "p": "1,000 AED"
+   },
+   {
+    "d": "90 min",
+    "p": "1,400 AED"
+   }
+  ]
+ },
+ "deep-tissue-massage-dubai": {
+  "title": "Deep Tissue Massage Dubai | Muscle Pain Relief | KSPA",
+  "description": "Deep tissue massage in Dubai at KSPA. Firm pressure for chronic pain, stiff muscles, and sports recovery. 60 min 550 AED | 90 min 850 AED. Mövenpick Hotel, Oud Metha.",
+  "h1": "Deep Tissue Massage Dubai: Targeted Muscle Relief at KSPA",
+  "image": "deep-tissue-massage-dubai-new-1",
+  "prices": [
+   {
+    "d": "60 min",
+    "p": "550 AED"
+   },
+   {
+    "d": "90 min",
+    "p": "850 AED"
+   }
+  ]
+ },
+ "four-hands-massage-dubai": {
+  "title": "Four Hands Massage in Dubai | Two Therapists | KSPA",
+  "description": "Four hands massage in Dubai at KSPA with two certified therapists. From AED 1,000 in a private room at Mövenpick Hotel, Oud Metha.",
+  "h1": "Four Hands Massage Dubai for Deep Relaxation and Full-Body Coverage",
+  "image": "four-hands-massage-dubai-new",
+  "prices": [
+   {
+    "d": "60 min",
+    "p": "1,000 AED"
+   },
+   {
+    "d": "90 min",
+    "p": "1,400 AED"
+   }
+  ]
+ },
+ "home": {
+  "title": "Luxury European Massage Spa in Dubai | KSPA Oud Metha",
+  "description": "Experience luxury European massage at KSPA in Mövenpick Hotel Bur Dubai. Swedish, Thai, Deep Tissue & Moroccan Bath. Book today.",
+  "h1": "Massage Spa Dubai at KSPA | Personalised Massage Treatments",
+  "image": "tension-relaxation-massage-dubai-1",
+  "prices": []
+ },
+ "hot-stone-massage-dubai": {
+  "title": "Hot Stone Massage in Dubai | Basalt Stone Treatment | KSPA",
+  "description": "Hot stone massage in Dubai at KSPA. Heated basalt stones at 50 to 55°C reach muscle depth that pressure alone cannot reach: 60 min 550 AED, 90 min 850 AED.",
+  "h1": "Hot Stone Massage Dubai with Heated Basalt Stones",
+  "image": "hot-stone-massage-dubai-1",
+  "prices": [
+   {
+    "d": "60 min",
+    "p": "550 AED"
+   },
+   {
+    "d": "90 min",
+    "p": "850 AED"
+   }
+  ]
+ },
+ "lomi-lomi-massage": {
+  "title": "Lomi Lomi Massage Dubai | Authentic Hawaiian Spa | KSPA",
+  "description": "Relax and rejuvenate with Lomi Lomi Massage Dubai, authentic Hawaiian massage therapy for deep body, mind & foot relaxation near you.",
+  "h1": "Lomi Lomi Massage Dubai, True Hawaiian Healing Therapy",
+  "image": "lomi-lomi-massage-dubai-1",
+  "prices": [
+   {
+    "d": "60 min",
+    "p": "550 AED"
+   },
+   {
+    "d": "90 min",
+    "p": "850 AED"
+   }
+  ]
+ },
+ "moroccan-bath-dubai": {
+  "title": "Best Moroccan Bath in Dubai | Authentic Hammam Ritual | KSPA",
+  "description": "Enjoy an authentic Moroccan bath in Dubai with deep cleansing, exfoliation, and relaxation. A hygienic hammam spa experience for men and women near you.",
+  "h1": "Moroccan Bath Dubai: Traditional Hammam at KSPA",
+  "image": "moroccan-bath-dubai",
+  "prices": [
+   {
+    "d": "45 min",
+    "p": "450 AED"
+   },
+   {
+    "d": "90 min",
+    "p": "650 AED"
+   }
+  ]
+ },
+ "our-team": {
+  "title": "Meet Our Expert Spa Therapists in Dubai | KSPA Team",
+  "description": "Meet KSPA’s experienced spa therapists in Dubai. Our friendly, trained team is dedicated to your comfort, relaxation, and high-quality wellness care.",
+  "h1": "Our Team",
+  "image": "kspa-dubai-massage-team",
+  "prices": []
+ },
+ "privacy-policy": {
+  "title": "Privacy Policy | KSPA",
+  "description": "Learn how KSPA collects, uses, stores, and protects your personal information when you visit our website, contact us, or book a massage or spa treatment in Dubai.",
+  "h1": "Privacy Policy",
+  "image": null,
+  "prices": []
+ },
+ "services": {
+  "title": "Spa & Massage Services in Dubai | Relax, Refresh | KSPA",
+  "description": "Explore premium spa and massage services in Dubai at KSPA. From relaxing massages to Moroccan baths, unwind in a calm, professional spa setting",
+  "h1": "Our Services",
+  "image": "four-hands-massage-dubai-new",
+  "prices": []
+ },
+ "six-hands-massage-dubai": {
+  "title": "Six Hands Massage in Dubai | Three Therapists, One Session",
+  "description": "Experience a six-hands massage in Dubai at KSPA. Three certified therapists, private treatment room inside Mövenpick Hotel, Oud Metha. From AED 2,300.",
+  "h1": "Six Hands Massage Dubai: Three Therapists, One Session",
+  "image": "six-hands-massage-dubai",
+  "prices": [
+   {
+    "d": "60 min",
+    "p": "2,300 AED"
+   },
+   {
+    "d": "90 min",
+    "p": "3,300 AED"
+   }
+  ]
+ },
+ "special-combo-massage": {
+  "title": "Massage & Moroccan Bath in Dubai | Deep Cleanse | KSPA",
+  "description": "Enjoy a massage and Moroccan bath in Dubai with deep cleansing, exfoliation, and relaxing massage, luxury Moroccan bath and massage near you.",
+  "h1": "Massage and Moroccan Bath in Dubai, Deep Cleansing & Total Relaxation",
+  "image": "massage-dubai-moroccan-bath-1-1",
+  "prices": []
+ },
+ "swedish-massage-dubai": {
+  "title": "Swedish Massage Dubai | Tension Relaxation Treatment | KSPA",
+  "description": "Swedish massage in Dubai at KSPA. Certified therapists, private rooms, light to medium pressure. 60 min 450 AED, 90 min 650 AED. Mövenpick Hotel, Oud Metha.",
+  "h1": "Swedish Massage in Dubai for Stress Relief & Full-Body Relaxation",
+  "image": "tension-relaxation-massage-dubai-1",
+  "prices": [
+   {
+    "d": "60 min",
+    "p": "450 AED"
+   },
+   {
+    "d": "90 min",
+    "p": "650 AED"
+   }
+  ]
+ },
+ "terms-of-use": {
+  "title": "Terms of Use | KSPA",
+  "description": "Read the Terms of Use for KSPA to understand the conditions for using our website, requesting appointments, payments, website content, and other important information.",
+  "h1": "Terms of Use",
+  "image": null,
+  "prices": []
+ },
+ "thai-massage-dubai": {
+  "title": "Thai Massage in Dubai | Traditional Thai Treatment | KSPA",
+  "description": "Thai massage in Dubai at KSPA. Assisted stretching, acupressure and joint work for flexibility. 60 min 550 AED | 90 min 850 AED. Mövenpick, Oud Metha.",
+  "h1": "Thai Massage Dubai for Stretching, Flexibility & Recovery",
+  "image": "stretching-massage-dubai-new-1",
+  "prices": [
+   {
+    "d": "60 min",
+    "p": "550 AED"
+   },
+   {
+    "d": "90 min",
+    "p": "850 AED"
+   }
+  ]
+ }
+}
