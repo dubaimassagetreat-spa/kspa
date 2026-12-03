@@ -1,2 +1,0 @@
-https://cdn.trustindex.io/assets/platform/Google/icon.svg mirror/ti/assets/platform/Google/icon.svg
-https://cdn.trustindex.io/assets/platform/Google/star/f.svg mirror/ti/assets/platform/Google/star/f.svg

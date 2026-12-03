@@ -1,2 +1,0 @@
-200 image/svg+xml 51351 https://cdn.trustindex.io/assets/platform/Google/icon.svg
-200 image/svg+xml 1726 https://cdn.trustindex.io/assets/platform/Google/star/f.svg
