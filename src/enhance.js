@@ -139,13 +139,21 @@ function reviews(root) {
   })
 }
 
-// Video backgrounds need the muted property set for autoplay.
+// Background video: loaded after the page itself, so it does not hold up the first paint.
 function videos(root) {
-  root.querySelectorAll('.guten-video-bg-wrapper video').forEach((v) => {
+  const vids = [...root.querySelectorAll('.guten-video-bg-wrapper video[data-src]')]
+  if (!vids.length) return
+  const start = () => vids.forEach((v) => {
     v.muted = true
+    v.autoplay = true
+    v.preload = 'auto'
+    v.src = v.getAttribute('data-src')
     const p = v.play()
     if (p && p.catch) p.catch(() => {})
   })
+  const later = () => setTimeout(start, 1500)
+  if (document.readyState === 'complete') later()
+  else window.addEventListener('load', later, { once: true })
 }
 
 // Gutenverse sliders (client logos, testimonials): same settings as the old site.
