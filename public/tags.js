@@ -1,7 +1,7 @@
 // Analytics and advertising tags for kspa.ae, carried over from the WordPress site:
 // Google tag GT-PJWL76X, Google Tag Manager container GTM-MFHTS7J and Facebook pixel 235628015067575.
-// To keep the first paint fast, the tags start on the first user interaction,
-// or 5 seconds after the page has loaded, whichever comes first.
+// The tags start as soon as the page has finished loading (or on the first
+// interaction, if that comes earlier), so short visits are still counted.
 window.dataLayer = window.dataLayer || [];
 function gtag() { dataLayer.push(arguments); }
 (function () {
@@ -31,7 +31,7 @@ function gtag() { dataLayer.push(arguments); }
     fbq('track', 'PageView');
   }
   events.forEach(function (e) { window.addEventListener(e, start, { passive: true }); });
-  function later() { setTimeout(start, 5000); }
+  function later() { setTimeout(start, 0); }
   if (document.readyState === 'complete') later();
   else window.addEventListener('load', later);
 })();
